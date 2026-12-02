@@ -1,5 +1,7 @@
 # linux-x86.redhat
 
+https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/redhat/plexmediaserver-1.43.6.11212-fa660d0cd.i686.rpm
+
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/redhat/plexmediaserver-1.43.5.11079-b3b13e506.i686.rpm
 
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11029-6bf8af3f0/redhat/plexmediaserver-1.43.5.11029-6bf8af3f0.i686.rpm

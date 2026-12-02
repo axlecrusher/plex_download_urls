@@ -1,5 +1,7 @@
 # linux-aarch64.qnap.md
 
+https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/qnap/PlexMediaServer-1.43.6.11212-fa660d0cd-aarch64.qpkg
+
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/qnap/PlexMediaServer-1.43.5.11079-b3b13e506-aarch64.qpkg
 
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11029-6bf8af3f0/qnap/PlexMediaServer-1.43.5.11029-6bf8af3f0-aarch64.qpkg

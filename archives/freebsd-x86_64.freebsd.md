@@ -1,5 +1,7 @@
 # freebsd-x86_64.freebsd
 
+https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/freebsd/PlexMediaServer-1.43.6.11212-fa660d0cd-FreeBSD-amd64.tar.bz2
+
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/freebsd/PlexMediaServer-1.43.5.11079-b3b13e506-FreeBSD-amd64.tar.bz2
 
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11029-6bf8af3f0/freebsd/PlexMediaServer-1.43.5.11029-6bf8af3f0-FreeBSD-amd64.tar.bz2

@@ -1,5 +1,7 @@
 # linux-x86_64.seagate.md
 
+https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/seagate/PlexMediaServer-1.43.6.11212-fa660d0cd-x86_64.rbw
+
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/seagate/PlexMediaServer-1.43.5.11079-b3b13e506-x86_64.rbw
 
 https://downloads.plex.tv/plex-media-server-new/1.43.5.11029-6bf8af3f0/seagate/PlexMediaServer-1.43.5.11029-6bf8af3f0-x86_64.rbw
